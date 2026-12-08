@@ -1,0 +1,29 @@
+apps/api/.paynex-test-key
+apps/api/.paynex-webhook-secret
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# PAYNEX secrets
+**/.paynex-*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Private keys and certificates
+*.pem
+*.key

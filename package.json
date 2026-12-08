@@ -1,0 +1,9 @@
+{
+  "name": "paynex",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @paynex/web",
+    "dev:api": "npm run dev --workspace @paynex/api"
+  }
+}
